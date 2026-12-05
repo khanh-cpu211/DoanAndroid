@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841787077964",
+    "project_id": "mymusicapp-51879",
+    "storage_bucket": "mymusicapp-51879.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841787077964:android:23d225f96338659bcd4be9",
+        "android_client_info": {
+          "package_name": "com.example.mymusicapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL9N6H3bwiiNj03rILerGwBZzrIJdZW58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

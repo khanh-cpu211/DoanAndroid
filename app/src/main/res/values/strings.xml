@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Music App</string>
+    <string name="nav_offline">Trên máy</string>
+    <string name="nav_online">Trực tuyến</string>
+    <string name="nav_library">Thư viện</string>
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="confirm_password">Nhập lại mật khẩu</string>
+    <string name="no_account">Chưa có tài khoản? Đăng ký</string>
+    <string name="have_account">Đã có tài khoản? Đăng nhập</string>
+    <string name="skip_offline">Dùng chế độ Offline</string>
+    <string name="grant_permission">Cấp quyền truy cập nhạc</string>
+    <string name="permission_needed">Ứng dụng cần quyền đọc bộ nhớ để quét nhạc trên máy</string>
+    <string name="no_internet">Không có kết nối mạng</string>
+    <string name="retry">Thử lại</string>
+    <string name="favorites">Yêu thích</string>
+    <string name="playlists">Playlist</string>
+    <string name="new_playlist">Tạo playlist</string>
+    <string name="search_hint">Tìm bài hát, ca sĩ…</string>
+    <string name="now_playing">Đang phát</string>
+</resources>
